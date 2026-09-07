@@ -1,4 +1,4 @@
-# qcut — releases
+# qcut - releases
 
 Downloads for **qcut**, a frame-accurate video trimmer for gameplay replay clips.
 
@@ -10,7 +10,7 @@ Grab the newest build from the [releases page](https://github.com/oasisdfg/qcut-
 
 | | |
 |---|---|
-| `qcut-<version>-setup.exe` | Installer. **Use this one** — it updates itself. |
+| `qcut-<version>-setup.exe` | Installer. **Use this one** - it updates itself. |
 | `qcut-<version>-portable.exe` | Runs without installing. Cannot update itself. |
 
 Windows 10/11, 64-bit. FFmpeg ships inside the download; nothing else to install.
